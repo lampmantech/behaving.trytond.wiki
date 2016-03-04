@@ -1,0 +1,13 @@
+Welcome to the trytond_scenari project:
+http://github.com/lampmantech/trytond_scenari
+
+This module provides scenario testing for trytond using behave BDD
+(Behaviour Driven Development), and for loading trytond database
+information and code using BDD. The module is a work-in-progress.
+
+Behaviour Driven Development allows us to refactor the scenarios
+in Tryton's doctests, to provide easy-to-use templates for end-users
+to carry out the major tasks of Tryton. By migrating doctest scenarios to
+trytond_scenari, the testing moves from the developer into the hands
+of the end-user. At the same time, duplication of code is eliminated.
+
