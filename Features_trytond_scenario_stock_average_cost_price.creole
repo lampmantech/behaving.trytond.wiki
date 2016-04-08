@@ -7,8 +7,8 @@
 ===   Scenario: test stock ===
 
       **Given** Create database with pool.test set to True \\
-        **And** Ensure that the "account" module is loaded \\
-        **And** Ensure that the "stock" module is loaded \\
+        **And** Ensure that the {{{"account"}}} module is loaded \\
+        **And** Ensure that the {{{"stock"}}} module is loaded \\
         **And** Create parties \\
         **And** Set the default feature data \\
         **And** Set the feature data with values \\
@@ -23,21 +23,21 @@
 ===   Scenario: Create the company to test the module ===
     	      We have no chart of accounts.
 
-      **Given** Create the company with default COMPANY_NAME and Currency code "USD" \\
+      **Given** Create the company with default COMPANY_NAME and Currency code {{{"USD"}}} \\
         **And** Reload the default User preferences into the context \\
 
 ===   Scenario: Create the ProductTemplate for the products that we will stock ===
     	      We have no chart of accounts.
 
-      **Given** Create an instance of "product.template" \\
-      	    named "T/SACP Product Template" with |name|value| fields
+      **Given** Create an instance of {{{"product.template"}}} \\
+      	    named {{{"T/SACP Product Template"}}} with |name|value| fields
             | name              | value   	|
             | type	      | goods   	|
             | list_price 	      | 300     	|
             | cost_price 	      | 80      	|
             | default_uom	      | Unit    	|
             | cost_price_method | average 	|
-        **And** Stock Move of product of ProductTemplate named "T/SACP Product Template"\\
+        **And** Stock Move of product of ProductTemplate named {{{"T/SACP Product Template"}}}\\
 	    between locations with |name|value| fields
             | name                | value 	|
             | uom 	        | Unit  	|
@@ -49,7 +49,7 @@
             | unit_price 		| 100 		|
             | currency 		| USD 		|
         **And** T/SACP Check Cost Price is 100 \\
-        **And** Stock Move of product of ProductTemplate named "T/SACP Product Template"\\
+        **And** Stock Move of product of ProductTemplate named {{{"T/SACP Product Template"}}}\\
 	    between locations with |name|value| fields
             | name                | value 	|
             | uom 	        | Unit  	|

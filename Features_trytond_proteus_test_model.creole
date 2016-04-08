@@ -4,7 +4,7 @@
 
 ===   Scenario: proteus test_model.py ===
 
-      **Given** Ensure that the "party" module is loaded \\
+      **Given** Ensure that the {{{"party"}}} module is loaded \\
         **And** proteus/test_model test_class_cache \\
         **And** proteus/test_model test_class_method \\
         **And** proteus/test_model test_find \\

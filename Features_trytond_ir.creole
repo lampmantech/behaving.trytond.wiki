@@ -7,7 +7,7 @@
 	     onto the admin user. The code works but no
 	     attachment shows up on the user...
 
-      **Given** Ensure that the "party" module is loaded \\
+      **Given** Ensure that the {{{"party"}}} module is loaded \\
         **And** ir/attachment test \\
 
 
